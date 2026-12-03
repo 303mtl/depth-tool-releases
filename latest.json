@@ -5,10 +5,10 @@
   "notes": "303 PULSE is now called Depth Chase. New: a Looks row (Raster red, Raster duo, Kick waves, Kick centre) for one-click looks. Kick centre sends every kick out from the middle of the frame through the depth, with a glow halo around close figures. Three new sliders in the WAVE tab: From the centre, Glow halo, Halo radius.",
   "date": "2026-12-01",
   "win": {
-    "version": "1.0.3",
-    "url": "https://github.com/303mtl/depth-tool-releases/releases/download/win-v1.0.3/KinectDepthStudio-win.zip",
-    "installer": "https://github.com/303mtl/depth-tool-releases/releases/download/win-v1.0.3/KinectDepthStudio-Setup.exe",
-    "notes": "Layout fix: with portrait (9:16) videos the preview no longer pushes the timeline off-screen. New: drag the edges of the side panels to resize them, and drag the bar above the view buttons to make the timeline taller. Double-click a handle to reset.",
-    "date": "2026-10-16"
+    "version": "1.0.6",
+    "url": "https://github.com/303mtl/depth-tool-releases/releases/download/win-v1.0.6/KinectDepthStudio-win.zip",
+    "installer": "https://github.com/303mtl/depth-tool-releases/releases/download/win-v1.0.6/KinectDepthStudio-Setup.exe",
+    "notes": "Kinect Depth Studio 1.0.6 for Windows",
+    "date": "2026-12-03"
   }
 }
